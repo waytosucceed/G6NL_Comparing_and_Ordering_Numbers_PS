@@ -1,0 +1,280 @@
+{
+  "heading": "G6_Comparing and Ordering Numbers",
+  "topics": [
+    {
+        "heading": "Comparing and Ordering Numbers",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Anya collected three rare stamps with the following serial numbers:<br> Stamp A: 62,098; Stamp B: 60,928; Stamp C: 62,809.<br> Which stamp has the highest serial number?"],
+    "options": [
+      { "text": "Stamp A" },
+      { "text": "Stamp B" },
+      { "text": "Stamp C" },
+      { "text": "All are equal" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["A spaceship landed at three locations with these entry codes:<br> Code 1: 87,309; Code 2: 87,039; Code 3: 87,390.<br> Which code is the smallest?"],
+    "options": [
+      { "text": "Code 1" },
+      { "text": "Code 2" },
+      { "text": "Code 3" },
+      { "text": "Code 1 and 2 are equal" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Three fish swam different distances:<br> Fish A: 2.507 m; Fish B: 2.57 m; Fish C: 2.5070 m.<br> Which fish swam the farthest?"],
+    "options": [
+      { "text": "Fish A" },
+      { "text": "Fish B" },
+      { "text": "Fish C" },
+      { "text": "All are equal" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Maya poured milk into three jars:<br> Jar 1: 1.205 L, Jar 2: 1.25 L, Jar 3: 1.025 L.<br> Which jar has the least milk?"],
+    "options": [
+      { "text": "Jar 1" },
+      { "text": "Jar 2" },
+      { "text": "Jar 3" },
+      { "text": "All are equal" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Arrange the following numbers in ascending order:<br>70,408; 70,084; 70,840; 70,048"],
+    "options": [
+      { "text": "70,048, 70,084, 70,408, 70,840" },
+      { "text": "70,840, 70,408, 70,084, 70,048" },
+      { "text": "70,084, 70,048, 70,408, 70,840" },
+      { "text": "70,048, 70,408, 70,084, 70,840" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Using digits 3, 0, 9, 2, what is the smallest 4-digit number?"],
+    "options": [
+      { "text": "3092" },
+      { "text": "3029" },
+      { "text": "2093" },
+      { "text": "2039" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["What is the greatest 3-digit number made using only digits 4 and 5 (repetition allowed)?"],
+    "options": [
+      { "text": "554" },
+      { "text": "555" },
+      { "text": "544" },
+      { "text": "545" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Your calculator gives digits: 0, 1, 6, 9. What is the smallest number you can make?"],
+    "options": [
+      { "text": "1096" },
+      { "text": "1069" },
+      { "text": "1609" },
+      { "text": "9610" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Zara listed toy prices:<br> Toy A: $129, Toy B: $219, Toy C: $291, Toy D: $192.<br> Arrange in ascending order."],
+    "options": [
+      { "text": "A, D, B, C" },
+      { "text": "A, B, D, C" },
+      { "text": "D, A, B, C" },
+      { "text": "A, D, C, B" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["What is the smallest 5-digit number?"],
+    "options": [
+      { "text": "10000" },
+      { "text": "9999" },
+      { "text": "1000" },
+      { "text": "11111" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Aarav collected stamps from different countries. He counted the total pieces in each packet:<br> Packet A: 15,742; Packet B: 15,427; Packet C: 15,674.<br> Which contains the greatest number of stamps?"],
+    "options": [
+      { "text": "15,742" },
+      { "text": "15,427" },
+      { "text": "15,674" },
+      { "text": "All are equal" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Meera wrote three large numbers in her diary but forgot the biggest one: 92,608 ; 92,068 ; 90,862.<br> Which number is the largest among these?"],
+    "options": [
+      { "text": "92,608" },
+      { "text": "92,068" },
+      { "text": "90,862" },
+      { "text": "92,680" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Three friends counted the steps they walked in a park.<br>Who walked the least number of steps?"],
+    "options": [
+      { "text": "Rishi" },
+      { "text": "Maya" },
+      { "text": "Soham" },
+      { "text": "All are the same" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["Four bottles in a science lab were filled with juice:<br> Which has the most juice?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["A shopkeeper poured milk into three containers: Container A: 1.506 L; Container B: 1.56 L; Container C: 1.509 L.<br>Which container has the most milk?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "All same" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Arrange in ascending order:<br> 345,678; 234,567; 456,123; 123,890."],
+    "options": [
+      { "text": "234,567 ; 123,890 ; 456,123 ; 345,678" },
+      { "text": "456,123 ; 345,678 ; 234,567 ; 123,890" },
+      { "text": "123,890 ; 234,567 ; 345,678 ; 456,123" },
+      { "text": "345,678 ; 456,123 ; 123,890 ; 234,567" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A missing number had to fit between 4,532 and 4,890 in a list. Which number should not be placed there?"],
+    "options": [
+      { "text": "4,600" },
+      { "text": "4,720" },
+      { "text": "4,845" },
+      { "text": "5,012" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": ["A robot rearranged digits 9, 4, 2, 7 to make the greatest possible number. Which number will it form?"],
+    "options": [
+      { "text": "9742" },
+      { "text": "9472" },
+      { "text": "9724" },
+      { "text": "9427" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["A digital lock shows a four digit number made from 3, 1, 8, and 0. What is the smallest 4-digit number possible?"],
+    "options": [
+      { "text": "1038" },
+      { "text": "1308" },
+      { "text": "0183" },
+      { "text": "1083" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["A 2-digit display board can use only digits 2 and 0 (repetition allowed). What is the greatest 2-digit number possible?"],
+    "options": [
+      { "text": "22" },
+      { "text": "20" },
+      { "text": "02" },
+      { "text": "00" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": ["Look at the number 63,419.<br>Statement: The face value of 4 is less than its place value.<br>Is the statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": ["Look at the number 82,706.<br>Statement: The face value of 6 is less than its place value.<br>Is the statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": ["Look at the number 95,381.<br>Statement: The face value of 8 is less than its place value.<br>Is the statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": ["Sophia has two bottles of juice.<br>Bottle A contains 1.08 litres of juice.<br>Bottle B contains 1.80 litres of juice.<br>Statement: Bottle A has a larger amount of juice than Bottle B.<br>Is the statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": ["Noah has two containers of milk.<br>Container X has 2.05 litres of milk.<br>Container Y has 2.005 litres of milk.<br>Statement: Container X has more milk than Container Y.<br>Is the statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+      }
+  ]
+}
